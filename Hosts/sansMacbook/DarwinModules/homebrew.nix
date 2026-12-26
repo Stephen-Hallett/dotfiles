@@ -27,8 +27,5 @@
       "Notability" = 360593530;
       "Infuse" = 1136220934;
     };
-    onActivation.autoUpdate = true;
-    onActivation.upgrade = true;
-    onActivation.cleanup = "zap";
   };
 }

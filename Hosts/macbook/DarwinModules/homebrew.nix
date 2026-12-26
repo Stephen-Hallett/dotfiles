@@ -10,14 +10,12 @@
       # ----- General -----
       "zoom"
       # ----- Personal -----
-      "ultimaker-cura"
       "jagex"
       "runelite"
       "arduino-ide"
       "nextcloud"
       "moonlight"
       "creality-print"
-      "league-of-legends"
       "cursor"
     ];
     masApps = {
@@ -25,8 +23,5 @@
       "Xcode" = 497799835;
       "Infuse" = 1136220934;
     };
-    onActivation.autoUpdate = true;
-    onActivation.upgrade = true;
-    onActivation.cleanup = "zap";
   };
 }
