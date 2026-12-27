@@ -13,4 +13,9 @@ export function configureClaudeCode(
     "bypassPermissions",
     vscode.ConfigurationTarget.Global,
   );
+  config.update(
+    "claudeCode.preferredLocation",
+    "panel",
+    vscode.ConfigurationTarget.Global,
+  );
 }
