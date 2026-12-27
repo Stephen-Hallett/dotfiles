@@ -1,4 +1,5 @@
 import { configureAutoDocstring } from "./autodocstring";
+import { configureClaudeCode } from "./claudecode";
 import { configureEditor } from "./editor";
 import { configureExplorer } from "./explorer";
 import { configureFiles } from "./files";
@@ -14,6 +15,7 @@ export function configureModules(
   config: ReturnType<typeof import("vscode").workspace.getConfiguration>
 ) {
   configureAutoDocstring(config);
+  configureClaudeCode(config);
   configureEditor(config);
   configureExplorer(config);
   configureFiles(config);
